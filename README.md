@@ -38,3 +38,8 @@ docker build -t recetaya-usuarios:ev3 .
 ```
 
 La ejecución integrada se realiza desde Docker Compose del repositorio recetayaapigateway.
+
+Verificacion AWS
+Se comprobaron los roles MEDICO y FARMACEUTICO, el inicio de sesion
+mediante HTTPS y la consulta autenticada de usuarios.
+Las solicitudes sin token o con token invalido fueron rechazadas.
